@@ -52,6 +52,6 @@ This assumes you have connected successfully to your Filebrowser server via an i
 3. Continue to set up your Filebrowser server as you wish!
 
 ## Credits
-I had massive help from: [**the filebrowser (quantum) wiki**](https://github.com/gtsteffaniak/filebrowser/wiki/Getting-Started)
-Also, shoutout to this Reddit post: [**coolify filebrowser Reddit post**](https://www.reddit.com/r/selfhosted/comments/1le622j/coolify_filebrowser/)
+I had massive help from: [**the filebrowser (quantum) wiki**](https://github.com/gtsteffaniak/filebrowser/wiki/Getting-Started)<br></br>
+Also, shoutout to this Reddit post: [**coolify filebrowser Reddit post**](https://www.reddit.com/r/selfhosted/comments/1le622j/coolify_filebrowser/)<br></br>
 This is also a cool tool I used: [**make a file into a single line with character returns**](https://simpleinternettool.com/replace-line-breaks-with-n/)
