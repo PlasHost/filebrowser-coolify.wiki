@@ -27,6 +27,7 @@ This assumes you did **Step 1**.
 5. Click `Save`.
 6. Insert this as `Name`: `FILEBROWSER_CONFIG`
 7. Insert this as `Value`: `./data/config.yaml` **NOTE:** *DO NOT CHANGE THIS!*
+8. Click `Save`.
 
 ### Step 3 (Optional): Enable/Disable Auto Deploy
 This assumes you did **Step 1**.
