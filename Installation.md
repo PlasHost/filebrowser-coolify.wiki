@@ -41,12 +41,12 @@ This assumes you did **Step 1**.
 3. Ensure it has `https://` or `http://` at the front!
 4. Click `Save` at the top.
 
-### Deploy Your Filebrowser Server
+### Step 5: Deploy Your Filebrowser Server
 This assumes you did **Step 1** and **Step 2**.
 1. Click the `Deploy` button on the right of your new resource.
 2. Wait for your server to deploy. (You can check this in the `Logs` tab.)
 
-### Setup Filebrowser
+### Step 6: Setup Filebrowser
 This assumes you have connected successfully to your Filebrowser server via an internet browser (new tab).
 1. Username: `admin`.
 2. Password: the same password you put in for your `FILEBROWSER_ADMIN_PASSWORD` Environment Variable.
